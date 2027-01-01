@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>POLISH THE LANE — every sweep lays a faster lane that lasts all 8 ends: 16 stones, 5 skips, sheet-memory physics</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #0a1420;
+    min-height: 100vh;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    font-family: system-ui, sans-serif;
+  }
+  #wrap {
+    width: min(1280px, 100vw);
+  }
+  canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 18px 60px rgba(0, 0, 0, 0.55);
+    cursor: crosshair;
+  }
+  #hint {
+    color: #9db8cf;
+    text-align: center;
+    font-size: 14px;
+    padding: 8px 12px 14px;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="hint">Mouse aim · wheel weight · ←/→ turn · 1–4 call your shot · ENTER deliver · hold SPACE to sweep and polish your lane</div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
